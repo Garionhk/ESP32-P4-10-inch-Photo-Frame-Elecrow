@@ -2,7 +2,8 @@
 
 📺 Cantonese Video walkthrough:  : https://youtu.be/FooR-aPJRZQ
 
-Product used in this project : ELECROW CrowPanel Advanced 10.1inch ESP32-P4: https://www.elecrow.com/crowpanel-advanced-10-1inch-esp32-p4-hmi-ai-display-1024x600-ips-touch-screen-wifi-6.html?idd=5
+Product used in this project : 
+ELECROW CrowPanel Advanced 10.1inch ESP32-P4: https://www.elecrow.com/crowpanel-advanced-10-1inch-esp32-p4-hmi-ai-display-1024x600-ips-touch-screen-wifi-6.html?idd=5
 
 
 ESP-IDF firmware that turns an **Elecrow CrowPanel Advanced 10.1" ESP32-P4 HMI
